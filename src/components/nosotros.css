@@ -1,0 +1,13 @@
+/* Toda la página llena de latas de Coca Cola (GIF de Tenor repetido como fondo) */
+.nos {
+  min-height: calc(100vh - 62px + 90px);
+  margin-bottom: -90px; /* tapa el espacio reservado al botón de WhatsApp */
+  background-color: #000;
+  background-image: url("https://media1.tenor.com/m/9peydw5SCe4AAAAC/coca-cola.gif");
+  background-repeat: repeat;
+  background-size: 320px 320px;
+}
+
+@media (max-width: 560px) {
+  .nos { background-size: 200px 200px; }
+}

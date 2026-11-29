@@ -1,0 +1,28 @@
+:root {
+  --negro: #0d0d0f;
+  --texto: #1c1c21;
+  --gris: #6b6f7b;
+  --borde: #e6e8ee;
+  --fondo: #f5f6fa;
+  --blanco: #ffffff;
+  --acento: #4f68e5;
+  --acento-oscuro: #3b51c8;
+  --verde: #25d366;
+  --radio: 16px;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, p { margin: 0; }
+a { color: inherit; }
+img { max-width: 100%; }

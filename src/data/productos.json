@@ -1,0 +1,280 @@
+[
+  {
+    "id": "cel-motorola-g35",
+    "nombre": "Motorola G35 4/256GB Negro",
+    "categoria": "celulares",
+    "marca": "Motorola",
+    "precio": 320000,
+    "descripcion": "Motorola G35 nuevo con conectividad 5G, pantalla de 120Hz y parlantes estéreo con Dolby Atmos.",
+    "especificaciones": {
+      "Estado": "Nuevo",
+      "Pantalla": "6.72\" FHD+ 120Hz",
+      "Procesador": "Unisoc T760",
+      "RAM": "4 GB (+ RAM Boost)",
+      "Almacenamiento": "256 GB",
+      "Cámara": "50MP + gran angular 8MP",
+      "Batería": "5000 mAh"
+    },
+    "imagenes": [
+      "/img/productos/cel-motorola-g35-1.jpg",
+      "/img/productos/cel-motorola-g35-2.jpg",
+      "/img/productos/cel-motorola-g35-3.jpg",
+      "/img/productos/cel-motorola-g35-4.jpg",
+      "/img/productos/cel-motorola-g35-5.jpg",
+      "/img/productos/cel-motorola-g35-6.webp",
+      "/img/productos/cel-motorola-g35-7.webp",
+      "/img/productos/cel-motorola-g35-8.webp"
+    ]
+  },
+  {
+    "id": "cel-motorola-e15",
+    "nombre": "Motorola E15 2/64GB Blue",
+    "categoria": "celulares",
+    "marca": "Motorola",
+    "precio": 210000,
+    "descripcion": "Motorola E15 nuevo en caja sellada, color azul. Almacenamiento ampliable.",
+    "especificaciones": {
+      "Estado": "Nuevo en caja sellada",
+      "Pantalla": "6.67\" HD+",
+      "Procesador": "MediaTek Helio G81",
+      "RAM": "2 GB",
+      "Almacenamiento": "64 GB ampliable",
+      "Cámara": "32MP",
+      "Batería": "5200 mAh",
+      "Sistema": "Android 14 (Go Edition)"
+    },
+    "imagenes": [
+      "/img/productos/cel-motorola-e15-1.jpg",
+      "/img/productos/cel-motorola-e15-2.jpg",
+      "/img/productos/cel-motorola-e15-3.webp",
+      "/img/productos/cel-motorola-e15-4.webp",
+      "/img/productos/cel-motorola-e15-5.webp"
+    ]
+  },
+  {
+    "id": "cel-poco-c71",
+    "nombre": "Xiaomi Poco C71 4/128GB Black",
+    "categoria": "celulares",
+    "marca": "Xiaomi",
+    "precio": 220000,
+    "descripcion": "Xiaomi Poco C71 nuevo con pantalla de 120Hz y carga rápida.",
+    "especificaciones": {
+      "Estado": "Nuevo",
+      "Pantalla": "6.88\" HD+ 120Hz",
+      "Procesador": "Octa-Core",
+      "RAM": "4 GB",
+      "Almacenamiento": "128 GB ampliable",
+      "Cámara": "Dual 32MP",
+      "Batería": "5200 mAh con carga rápida",
+      "Sistema": "Android 15"
+    },
+    "imagenes": [
+      "/img/productos/cel-poco-c71-1.jpg",
+      "/img/productos/cel-poco-c71-2.webp",
+      "/img/productos/cel-poco-c71-3.webp",
+      "/img/productos/cel-poco-c71-4.webp",
+      "/img/productos/cel-poco-c71-5.webp"
+    ]
+  },
+  {
+    "id": "audio-airpods-5",
+    "nombre": "AirPods 5 con carga inalámbrica",
+    "categoria": "audio",
+    "marca": "Apple",
+    "precio": 195,
+    "descripcion": "AirPods 5 con carga inalámbrica, 100% originales, traídos de Apple Store Italia y en caja sellada.",
+    "especificaciones": {
+      "Estado": "Nuevo en caja sellada",
+      "Carga": "Inalámbrica"
+    },
+    "imagenes": [
+      "/img/productos/audio-airpods-5-1.jpg",
+      "/img/productos/audio-airpods-5-2.jpg",
+      "/img/productos/audio-airpods-5-3.jpg",
+      "/img/productos/audio-airpods-5-4.jpg",
+      "/img/productos/audio-airpods-5-5.jpg",
+      "/img/productos/audio-airpods-5-6.jpg",
+      "/img/productos/audio-airpods-5-7.jpg",
+      "/img/productos/audio-airpods-5-8.jpg"
+    ],
+    "moneda": "USD"
+  },
+  {
+    "id": "pc-i9-12900f",
+    "nombre": "Procesador Intel Core i9 12900F 5.1GHz Turbo Socket 1700",
+    "categoria": "pc-y-partes",
+    "marca": "Intel",
+    "precio": 610000,
+    "descripcion": "Procesador Intel Core i9 12900F nuevo, sin uso.",
+    "especificaciones": {
+      "Estado": "Nuevo",
+      "Socket": "1700",
+      "Frecuencia turbo": "5.1 GHz",
+      "Generación": "Alder Lake"
+    },
+    "imagenes": [
+      "/img/productos/pc-i9-12900f-1.jpg"
+    ]
+  },
+  {
+    "id": "pc-fuente-mwe-750",
+    "nombre": "Fuente Cooler Master MWE Bronze 750 V3",
+    "categoria": "pc-y-partes",
+    "marca": "Cooler Master",
+    "precio": 115000,
+    "descripcion": "Fuente Cooler Master MWE Bronze 750 V3 nueva, sin uso y en caja sellada. Se entrega con la factura de compra.",
+    "especificaciones": {
+      "Estado": "Nuevo en caja sellada",
+      "Potencia": "750 W",
+      "Certificación": "80 Plus Bronze"
+    },
+    "imagenes": [
+      "/img/productos/pc-fuente-mwe-750-1.jpg",
+      "/img/productos/pc-fuente-mwe-750-2.jpg"
+    ]
+  },
+  {
+    "id": "pc-cooler-arctic-36",
+    "nombre": "Cooler CPU Arctic Freezer 36 A-RGB Blanco Doble Fan",
+    "categoria": "pc-y-partes",
+    "marca": "Arctic",
+    "precio": 89000,
+    "descripcion": "Cooler de CPU Arctic Freezer 36 A-RGB blanco con doble ventilador y pasta MX-6. Nuevo, sin uso y en su caja, con factura.",
+    "especificaciones": {
+      "Estado": "Nuevo",
+      "Ventiladores": "Doble",
+      "Iluminación": "A-RGB multicolor"
+    },
+    "imagenes": [
+      "/img/productos/pc-cooler-arctic-36-1.jpg",
+      "/img/productos/pc-cooler-arctic-36-2.jpg"
+    ]
+  },
+  {
+    "id": "pc-ssd-wd-green-1tb",
+    "nombre": "SSD WD Green 1TB nuevo sellado",
+    "categoria": "pc-y-partes",
+    "marca": "Western Digital",
+    "precio": 230000,
+    "descripcion": "SSD WD Green de 1TB nuevo en caja sellada.",
+    "especificaciones": {
+      "Estado": "Nuevo en caja sellada",
+      "Capacidad": "1 TB"
+    },
+    "imagenes": [
+      "/img/productos/pc-ssd-wd-green-1tb-1.jpg",
+      "/img/productos/pc-ssd-wd-green-1tb-2.webp"
+    ]
+  },
+  {
+    "id": "pc-teclado-redragon-k530",
+    "nombre": "Teclado Inalámbrico Redragon Draconic Pro K530 RGB 60% Switch Brown",
+    "categoria": "pc-y-partes",
+    "marca": "Redragon",
+    "precio": 49000,
+    "descripcion": "Teclado inalámbrico mecánico Redragon Draconic Pro K530 de 60%, RGB, switch Brown y layout en inglés. Poco uso, como nuevo.",
+    "especificaciones": {
+      "Estado": "Usado - Como nuevo",
+      "Formato": "60%",
+      "Switch": "Brown",
+      "Iluminación": "RGB",
+      "Conexión": "Inalámbrico"
+    },
+    "imagenes": [
+      "/img/productos/pc-teclado-redragon-k530-1.webp",
+      "/img/productos/pc-teclado-redragon-k530-2.webp",
+      "/img/productos/pc-teclado-redragon-k530-3.webp"
+    ]
+  },
+  {
+    "id": "pc-gpu-rx550",
+    "nombre": "Placa de video AMD Radeon RX 550 2GB",
+    "categoria": "pc-y-partes",
+    "marca": "AMD",
+    "precio": 90000,
+    "descripcion": "Placa de video AMD RX 550 de 2GB, nueva y sin uso.",
+    "especificaciones": {
+      "Estado": "Nuevo",
+      "Memoria": "2 GB"
+    },
+    "imagenes": [
+      "/img/productos/pc-gpu-rx550-1.jpg",
+      "/img/productos/pc-gpu-rx550-2.jpg",
+      "/img/productos/pc-gpu-rx550-3.jpg"
+    ]
+  },
+  {
+    "id": "pc-mother-h610m",
+    "nombre": "Mother ASRock H610M-HDV/M.2+ DDR5 Socket 1700",
+    "categoria": "pc-y-partes",
+    "marca": "ASRock",
+    "precio": 99000,
+    "descripcion": "Placa madre ASRock H610M-HDV/M.2+ para memoria DDR5, 100% nueva y sin uso.",
+    "especificaciones": {
+      "Estado": "Nuevo",
+      "Socket": "1700",
+      "Memoria": "DDR5",
+      "Chipset": "H610"
+    },
+    "imagenes": [
+      "/img/productos/pc-mother-h610m-1.jpg",
+      "/img/productos/pc-mother-h610m-2.jpg",
+      "/img/productos/pc-mother-h610m-3.jpg"
+    ]
+  },
+  {
+    "id": "pc-nvme-512gb-mp33",
+    "nombre": "SSD NVMe 512GB TeamGroup MP33 M.2 PCIe",
+    "categoria": "pc-y-partes",
+    "marca": "TeamGroup",
+    "precio": 225000,
+    "descripcion": "SSD NVMe TeamGroup MP33 de 512GB, nuevo en caja sellada. Se entrega con factura de compra.",
+    "especificaciones": {
+      "Estado": "Nuevo en caja sellada",
+      "Capacidad": "512 GB",
+      "Formato": "M.2 PCIe NVMe"
+    },
+    "imagenes": [
+      "/img/productos/pc-nvme-512gb-mp33-1.jpg",
+      "/img/productos/pc-nvme-512gb-mp33-2.jpg"
+    ]
+  },
+  {
+    "id": "pc-ram-ddr5-16gb",
+    "nombre": "Memoria RAM Kingston DDR5 16GB 5600MHz",
+    "categoria": "pc-y-partes",
+    "marca": "Kingston",
+    "precio": 460000,
+    "descripcion": "Memoria RAM Kingston DDR5 de 16GB a 5600MHz, nueva en caja sellada. Se entrega con factura de compra.",
+    "especificaciones": {
+      "Estado": "Nuevo en caja sellada",
+      "Capacidad": "16 GB",
+      "Tipo": "DDR5",
+      "Velocidad": "5600 MHz"
+    },
+    "imagenes": [
+      "/img/productos/pc-ram-ddr5-16gb-1.jpg",
+      "/img/productos/pc-ram-ddr5-16gb-2.jpg"
+    ]
+  },
+  {
+    "id": "acc-termo-stanley-800ml",
+    "nombre": "Termo Stanley 800ml Original",
+    "categoria": "accesorios",
+    "marca": "Stanley",
+    "precio": 145000,
+    "descripcion": "Termo Stanley de 800ml original, nuevo y en su caja.",
+    "especificaciones": {
+      "Estado": "Nuevo en caja",
+      "Capacidad": "800 ml"
+    },
+    "imagenes": [
+      "/img/productos/acc-termo-stanley-800ml-1.jpg",
+      "/img/productos/acc-termo-stanley-800ml-2.jpg",
+      "/img/productos/acc-termo-stanley-800ml-3.jpg",
+      "/img/productos/acc-termo-stanley-800ml-4.jpg",
+      "/img/productos/acc-termo-stanley-800ml-5.jpg",
+      "/img/productos/acc-termo-stanley-800ml-6.jpg"
+    ]
+  }
+]
